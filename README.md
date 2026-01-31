@@ -32,4 +32,4 @@ Autores
   - Kauan Galiski - Página de "Quem Somos"
 
 Link de acesso ao projeto no Figma:
-https://www.figma.com/design/oNoqVPAr6ixYL5MFKFalnL/The-Shirt-Club?node-id=0-1&p=f&t=4jf6eUl5aeaoYjFs-0
+[https://www.figma.com/design/oNoqVPAr6ixYL5MFKFalnL/The-Shirt-Club?node-id=0-1&p=f&t=4jf6eUl5aeaoYjFs-0](https://www.figma.com/design/oNoqVPAr6ixYL5MFKFalnL/The-Shirt-Club?node-id=0-1&t=uymBvTdGTADnJMeR-1)
